@@ -1,8 +1,8 @@
-# Fitness App — Spring Boot Microservices
+# TrainGauge
 
-A fitness tracking platform built as a set of Spring Boot microservices with a
-React frontend. Users log workouts and activities; an AI service generates
-personalised recommendations from that activity data.
+TrainGauge helps people track workouts and activities, then get personalised
+recommendations based on their training history. It combines a React web app
+with Spring Boot microservices.
 
 ## Architecture
 
@@ -14,7 +14,7 @@ personalised recommendations from that activity data.
 | **userservice** | — | User registration and profiles (PostgreSQL / JPA) |
 | **activityservice** | — | Activity & workout logging (MongoDB) |
 | **aiservice** | — | AI recommendations from activity data (Gemini + MongoDB) |
-| **fitness-app-frontend** | 5173 | React 19 + Vite + MUI + Redux Toolkit UI |
+| **traingauge-frontend** | 5173 | React 19 + Vite + MUI + Redux Toolkit web app |
 
 Services communicate over RabbitMQ (activity → AI) and REST via the gateway.
 Authentication is handled with Keycloak using OAuth2 / PKCE on the frontend.
@@ -35,6 +35,6 @@ Start the services in order:
 2. `configserver` (configuration)
 3. `userservice`, `activityservice`, `aiservice`
 4. `gateway`
-5. Frontend: `cd fitness-app-frontend && npm install && npm run dev`
+5. Frontend: `cd traingauge-frontend && npm install && npm run dev`
 
 Each service is a standalone Maven module — build and run with `./mvnw spring-boot:run`.

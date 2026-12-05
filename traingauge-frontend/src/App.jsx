@@ -41,10 +41,10 @@ function App() {
       }}
     >
       <Typography variant="h4" gutterBottom>
-        Welcome to the Fitness Tracker App
+        Welcome to TrainGauge
       </Typography>
       <Typography variant="subtitle1" sx={{ mb: 3 }}>
-        Please login to access your activities
+        Log in to track your activities and see your recommendations
       </Typography>
       <Button variant="contained" color="primary" size="large" onClick={() => {
                 logIn();
